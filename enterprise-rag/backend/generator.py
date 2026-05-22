@@ -1,6 +1,6 @@
 import os
 
-from mistralai import Mistral
+from mistralai.client import Mistral
 
 
 MODEL_NAME = "mistral-large-latest"
