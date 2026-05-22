@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Acme Enterprise RAG Assistant</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- LOGIN SCREEN -->
+<div id="login-screen" class="screen active">
+  <div class="login-card">
+    <div class="logo">
+      <div class="logo-icon">🏢</div>
+      <h1>Acme Enterprise<br><span>Intelligence Assistant</span></h1>
+    </div>
+    <p class="login-subtitle">Secure AI-powered access to enterprise knowledge</p>
+
+    <div class="user-grid">
+      <p class="select-label">Select your account to continue:</p>
+      <button class="user-btn" data-user="alice_admin" data-role="admin" data-dept="IT">
+        <span class="user-avatar">👤</span>
+        <span class="user-info">
+          <strong>Alice Admin</strong>
+          <span class="role-badge admin">ADMIN</span>
+          <small>IT Department</small>
+        </span>
+      </button>
+      <button class="user-btn" data-user="tom_hr" data-role="hr_manager" data-dept="Human Resources">
+        <span class="user-avatar">👤</span>
+        <span class="user-info">
+          <strong>Tom HR</strong>
+          <span class="role-badge hr_manager">HR MANAGER</span>
+          <small>Human Resources</small>
+        </span>
+      </button>
+      <button class="user-btn" data-user="fiona_finance" data-role="finance_analyst" data-dept="Finance">
+        <span class="user-avatar">👤</span>
+        <span class="user-info">
+          <strong>Fiona Finance</strong>
+          <span class="role-badge finance_analyst">FINANCE ANALYST</span>
+          <small>Finance</small>
+        </span>
+      </button>
+      <button class="user-btn" data-user="ivan_it" data-role="it_support" data-dept="IT Support">
+        <span class="user-avatar">👤</span>
+        <span class="user-info">
+          <strong>Ivan IT</strong>
+          <span class="role-badge it_support">IT SUPPORT</span>
+          <small>IT Support</small>
+        </span>
+      </button>
+      <button class="user-btn" data-user="eve_employee" data-role="employee" data-dept="Marketing">
+        <span class="user-avatar">👤</span>
+        <span class="user-info">
+          <strong>Eve Employee</strong>
+          <span class="role-badge employee">EMPLOYEE</span>
+          <small>Marketing</small>
+        </span>
+      </button>
+    </div>
+    <div id="login-error" class="error-msg" style="display:none;"></div>
+  </div>
+</div>
+
+<!-- CHAT SCREEN -->
+<div id="chat-screen" class="screen">
+  <header class="chat-header">
+    <div class="header-left">
+      <button id="logout-btn" class="icon-btn">←</button>
+      <div class="header-title">
+        <span class="header-logo">🏢</span>
+        <div>
+          <strong>Acme Enterprise Assistant</strong>
+          <small>Secure RAG Intelligence System</small>
+        </div>
+      </div>
+    </div>
+    <div class="header-right">
+      <div id="user-badge">
+        <span id="header-username"></span>
+        <span id="header-role-badge" class="role-badge"></span>
+      </div>
+    </div>
+  </header>
+
+  <div class="chat-layout">
+    <!-- Main chat area -->
+    <div class="chat-main">
+      <div id="messages" class="messages-container">
+        <div class="welcome-msg">
+          <div class="welcome-icon">🔍</div>
+          <h3>Welcome to Enterprise Intelligence</h3>
+          <p id="welcome-text">Ask me anything about company data, policies, systems, or records. Your access is governed by your role.</p>
+          <div class="sample-queries" id="sample-queries"></div>
+        </div>
+      </div>
+
+      <div class="input-area">
+        <div class="input-wrapper">
+          <textarea id="query-input" placeholder="Ask a question about company data..." rows="1"></textarea>
+          <button id="send-btn" class="send-btn">
+            <span class="send-icon">➤</span>
+          </button>
+        </div>
+        <div class="input-footer">
+          <span class="security-note">🔒 Responses are filtered based on your role permissions</span>
+          <span id="char-count">0 / 500</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sources sidebar -->
+    <div class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <h3>📎 Source Citations</h3>
+        <button class="close-sidebar" id="close-sidebar">×</button>
+      </div>
+      <div id="sources-panel" class="sources-panel">
+        <p class="no-sources">Sources from the latest response will appear here.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

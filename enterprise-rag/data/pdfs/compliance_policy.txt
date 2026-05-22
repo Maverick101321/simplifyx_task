@@ -1,0 +1,114 @@
+ACME CORPORATION — COMPLIANCE & REGULATORY POLICY
+Version 2.1 | Effective Date: March 15, 2024
+Classification: CONFIDENTIAL — HR_MANAGER + ADMIN ACCESS
+
+========================================================
+SECTION 1: REGULATORY COMPLIANCE FRAMEWORK
+========================================================
+
+1.1 Overview
+Acme Corporation operates under multiple regulatory frameworks including SOX (Sarbanes-Oxley Act), GDPR (General Data Protection Regulation), HIPAA (where applicable), and CCPA (California Consumer Privacy Act). This document outlines our obligations and internal controls.
+
+1.2 Compliance Officer
+Chief Compliance Officer: Margaret Chen (mchen@acmecorp.com)
+Deputy Compliance Officer: Robert Singh (rsingh@acmecorp.com)
+Compliance Hotline: 1-800-555-ACME (anonymous reporting available)
+
+========================================================
+SECTION 2: SOX COMPLIANCE
+========================================================
+
+2.1 Financial Reporting Controls
+All financial statements must be certified by CEO and CFO quarterly.
+Internal audit conducted by Deloitte LLP (Contract #ACME-AUDIT-2024).
+Material weaknesses must be disclosed within 4 business days.
+
+2.2 IT General Controls (ITGC)
+Access controls: Privileged access reviewed quarterly. No shared admin accounts permitted.
+Change management: All production changes require dual approval.
+Backup & recovery: Daily backups tested monthly. RTO: 4 hours, RPO: 1 hour.
+
+2.3 Segregation of Duties
+No employee may both initiate and approve financial transactions over $5,000.
+Payroll processing requires dual authorization for any changes.
+Treasury transactions over $100,000 require CFO approval.
+
+========================================================
+SECTION 3: GDPR COMPLIANCE
+========================================================
+
+3.1 Data Subject Rights
+Right to Access: Respond to subject access requests within 30 days.
+Right to Erasure: Delete personal data upon valid request within 30 days.
+Right to Portability: Provide data in machine-readable format.
+Data Protection Officer: Sarah Okonkwo (dpo@acmecorp.com)
+
+3.2 Data Processing Records
+All personal data processing activities documented in RoPA (Records of Processing Activities).
+Legal basis for processing must be established before data collection.
+Cross-border data transfers require Standard Contractual Clauses (SCCs).
+
+3.3 Breach Notification
+Data breaches must be reported to DPA within 72 hours if risk to individuals.
+Individuals must be notified without undue delay if high risk.
+Breach log maintained by Security team in system: BREACH-LOG-2024.
+
+========================================================
+SECTION 4: DATA RETENTION POLICY
+========================================================
+
+4.1 Retention Schedule
+Employee records: 7 years post-termination
+Financial records: 10 years
+Customer contracts: 10 years post-expiry
+Audit logs: 3 years
+Email communications: 3 years
+Security logs: 1 year
+
+4.2 Secure Disposal
+Physical documents: Cross-cut shredding using certified vendor (SecureShred Inc.)
+Digital data: DoD 5220.22-M standard wiping or cryptographic erasure
+Media destruction certificates maintained for all hardware disposals.
+
+========================================================
+SECTION 5: INCIDENT RESPONSE
+========================================================
+
+5.1 Incident Classification
+P1 — Critical: Data breach, ransomware, system outage. Response: 15 minutes.
+P2 — High: Unauthorized access attempt, policy violation. Response: 1 hour.
+P3 — Medium: Suspicious activity, phishing attempt. Response: 4 hours.
+P4 — Low: Policy question, access request. Response: 24 hours.
+
+5.2 Incident Response Team
+Incident Commander: VP of IT (James Park, jpark@acmecorp.com)
+Security Lead: Diana Torres (dtorres@acmecorp.com)
+Legal Counsel: External — Hawkins & Bryce LLP
+PR/Communications: CMO office
+
+5.3 Post-Incident Review
+All P1/P2 incidents require post-incident report within 5 business days.
+Root cause analysis required. Lessons learned distributed to leadership.
+Repeat incidents trigger mandatory 3rd party security audit.
+
+========================================================
+SECTION 6: THIRD PARTY RISK MANAGEMENT
+========================================================
+
+6.1 Vendor Assessment
+All vendors with access to Acme data must complete annual security questionnaire.
+Vendors handling PII require signed DPA (Data Processing Agreement).
+Critical vendors subject to on-site audit every 2 years.
+
+6.2 Current Critical Vendors (Confidential)
+- AWS (Cloud Infrastructure) — Tier 1
+- Salesforce (CRM) — Tier 1
+- Workday (HR System) — Tier 1
+- Deloitte (Audit) — Tier 1
+- Okta (Identity) — Tier 2
+
+========================================================
+DOCUMENT END — COMPLIANCE POLICY v2.1
+Owned by: Office of the Chief Compliance Officer
+Next Review Date: March 15, 2025
+========================================================

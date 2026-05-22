@@ -1,0 +1,130 @@
+ACME CORPORATION — IT INFRASTRUCTURE & SECURITY REPORT Q1 2024
+Classification: RESTRICTED — IT_SUPPORT + ADMIN ACCESS
+Prepared by: IT Operations Team | Date: April 5, 2024
+
+========================================================
+EXECUTIVE SUMMARY
+========================================================
+
+The IT infrastructure for Q1 2024 showed strong overall performance with 99.7% uptime across core systems. Three security incidents were recorded, all classified P3 or below. Infrastructure spend came in 4% under budget. Key achievements: completion of AWS migration Phase 2, deployment of EDR solution to all endpoints, and successful DR test.
+
+========================================================
+SECTION 1: INFRASTRUCTURE OVERVIEW
+========================================================
+
+1.1 On-Premises Infrastructure
+Primary Data Center: 200 Main St, Austin TX (owned)
+Secondary Data Center: 450 Park Ave, Chicago IL (leased, disaster recovery)
+Total servers: 847 physical, 2,341 virtual machines
+Storage capacity: 4.2 PB raw, 2.8 PB usable
+Network backbone: 10Gbps internal, 10Gbps redundant internet uplinks
+
+1.2 Cloud Infrastructure (AWS)
+Primary Region: us-east-1 (N. Virginia)
+DR Region: us-west-2 (Oregon)
+EC2 instances: 312 (mix of t3, m5, c5 families)
+RDS instances: 24 (PostgreSQL 15, MySQL 8.0)
+S3 storage: 847 TB across 156 buckets
+Monthly AWS spend Q1 2024: $284,750 avg
+
+1.3 Network Architecture
+Firewalls: Palo Alto PA-5450 (HA pair) at each DC
+VPN: Cisco AnyConnect, 2,400 concurrent user capacity
+SD-WAN: Deployed across 12 regional offices (Velocloud)
+Zero Trust initiative: 60% complete (target: Q3 2024)
+
+========================================================
+SECTION 2: SYSTEM PERFORMANCE Q1 2024
+========================================================
+
+2.1 Uptime Metrics
+Core ERP (SAP): 99.92% uptime (26 min unplanned downtime)
+CRM (Salesforce): 99.99% uptime (SaaS — vendor managed)
+HR System (Workday): 99.97% uptime (18 min unplanned downtime)
+Email (O365): 99.98% uptime (SaaS — vendor managed)
+Internal Portal: 99.61% uptime (4h 13m unplanned downtime — Jan 14 incident)
+
+2.2 Performance Benchmarks
+Average API response time: 142ms (target: <200ms) ✓
+Database query avg: 38ms (target: <100ms) ✓
+Page load time (p95): 1.8s (target: <3s) ✓
+CDN cache hit ratio: 94.2% (target: >90%) ✓
+
+2.3 Capacity Planning
+Current CPU utilization avg: 34% (healthy)
+Memory utilization avg: 61% (monitor — approaching threshold)
+Storage growth rate: 12TB/month (on-prem), 8TB/month (cloud)
+Projected storage expansion needed: Q4 2024 (on-prem)
+
+========================================================
+SECTION 3: SECURITY INCIDENTS Q1 2024
+========================================================
+
+3.1 Incident Summary
+Total incidents: 3 (1 P3, 2 P4)
+Zero P1 or P2 incidents. ← Positive trend vs Q4 2023 (2 P2s)
+
+3.2 Incident Details
+
+[INC-2024-001] — January 14, 2024 | P3
+Type: Unauthorized access attempt
+Description: 47 failed SSH login attempts against jump server from IP 185.234.XX.XX (Russia)
+Action taken: IP blocked at firewall, fail2ban rules updated, MFA enforced on all jump servers
+Status: Resolved
+
+[INC-2024-002] — February 28, 2024 | P4
+Type: Phishing attempt
+Description: 12 employees received spear phishing email mimicking CFO. 1 employee clicked link (no credentials entered).
+Action taken: Email quarantined, URL blocked, security awareness reminder sent to all staff
+Status: Resolved
+
+[INC-2024-003] — March 19, 2024 | P4
+Type: Policy violation
+Description: Developer pushed API keys to public GitHub repository
+Action taken: Keys rotated immediately (<4 min via automated secret scanner), repo made private, employee counseled
+Status: Resolved
+
+3.3 Vulnerability Management
+Critical vulns remediated: 14/14 (100%) within SLA
+High vulns remediated: 89/94 (94.7%) within SLA
+Patch compliance (endpoints): 97.3%
+Next external pentest: June 2024 (Rapid7 engaged)
+
+========================================================
+SECTION 4: ACTIVE SYSTEM CREDENTIALS & ACCESS
+========================================================
+NOTE: Access to this section requires admin role.
+
+4.1 Service Accounts (Rotate Quarterly)
+DB_SERVICE_ACCT: db-svc-prod@acmecorp.int [ACTIVE]
+API_GATEWAY_TOKEN: Managed via AWS Secrets Manager (arn:aws:secretsmanager:us-east-1:...)
+MONITORING_AGENT: datadog-agent@acmecorp.int [ACTIVE]
+BACKUP_SERVICE: veeam-svc@acmecorp.int [ACTIVE]
+
+4.2 Admin Access Matrix
+AWS Root: MFA enforced, break-glass only (sealed envelope, 2-person rule)
+AD Domain Admin: 4 accounts (jpark, dtorres, akumar, mlopez) — reviewed quarterly
+Database SA: Disabled on all production DBs — access via IAM roles only
+
+========================================================
+SECTION 5: Q2 2024 ROADMAP
+========================================================
+
+5.1 Planned Projects
+- Zero Trust completion (ZTNA rollout): $450K budget approved
+- SAP upgrade to S/4HANA: $1.2M project, begins Q2
+- Endpoint refresh (800 laptops): $680K approved
+- SIEM upgrade (Splunk → Microsoft Sentinel): Evaluation phase
+
+5.2 Risks & Mitigations
+Risk: Memory utilization trending high on DB cluster
+Mitigation: Scale-up approved for 3 RDS instances in April
+
+Risk: SAP S/4HANA migration complexity
+Mitigation: Accenture engaged as SI. Go-live target Q4 2024.
+
+========================================================
+DOCUMENT END — IT INFRASTRUCTURE REPORT Q1 2024
+Prepared by: James Park (VP IT) | Diana Torres (Security Lead)
+Next Report: July 5, 2024
+========================================================

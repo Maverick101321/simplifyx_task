@@ -1,0 +1,17 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-jose[cryptography]==3.3.0
+sentence-transformers==3.3.1
+transformers==4.46.3
+chromadb==0.5.23
+pypdf==5.1.0
+pandas==2.2.3
+mistralai==2.4.0
+python-multipart==0.0.20
+pydantic>=2.11.2,<3.0.0
+opentelemetry-api==1.39.1
+opentelemetry-sdk==1.39.1
+opentelemetry-exporter-otlp-proto-grpc==1.39.1
+opentelemetry-instrumentation-fastapi==0.60b1
+opentelemetry-semantic-conventions==0.60b1
+posthog==2.5.0

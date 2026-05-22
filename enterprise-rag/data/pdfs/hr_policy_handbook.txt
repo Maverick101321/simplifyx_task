@@ -1,0 +1,114 @@
+ACME CORPORATION — HUMAN RESOURCES POLICY HANDBOOK
+Version 4.2 | Effective Date: January 1, 2024
+Classification: INTERNAL — HR_MANAGER ACCESS REQUIRED
+
+========================================================
+SECTION 1: EMPLOYMENT POLICIES
+========================================================
+
+1.1 Equal Opportunity Employment
+Acme Corporation is an equal opportunity employer. We do not discriminate on the basis of race, color, religion, sex, national origin, age, disability, genetic information, or any other protected characteristic. All hiring, promotion, and compensation decisions are based solely on qualifications, performance, and business need.
+
+1.2 Employment Categories
+Full-Time Employees: Work 40 or more hours per week and are eligible for full benefits.
+Part-Time Employees: Work fewer than 40 hours per week. Benefits eligibility is prorated.
+Contractors: Engaged for specific projects. Not eligible for employee benefits.
+Interns: Temporary positions for students or recent graduates. Duration maximum 6 months.
+
+1.3 Probationary Period
+All new full-time employees serve a 90-day probationary period. During this time, employment may be terminated without notice. After successful completion, standard termination procedures apply.
+
+========================================================
+SECTION 2: COMPENSATION & BENEFITS
+========================================================
+
+2.1 Salary Bands (Confidential — HR Manager Eyes Only)
+Level 1 (Junior): $45,000 – $65,000 annually
+Level 2 (Mid): $65,000 – $90,000 annually
+Level 3 (Senior): $90,000 – $130,000 annually
+Level 4 (Lead/Principal): $130,000 – $175,000 annually
+Level 5 (Director): $175,000 – $240,000 annually
+Level 6 (VP/C-Suite): $240,000 – $500,000 annually
+
+2.2 Performance Bonuses
+Annual bonuses are awarded based on individual performance ratings and company financial performance.
+- Exceeds Expectations: 15–20% of base salary
+- Meets Expectations: 8–12% of base salary
+- Needs Improvement: No bonus
+
+2.3 Health Insurance
+Acme provides comprehensive health insurance through BlueCross BlueShield.
+- Medical: 80% employer covered, 20% employee
+- Dental: 70% employer covered
+- Vision: 60% employer covered
+Employee dependents may be added during open enrollment (October 1–31 annually).
+
+2.4 Retirement Plan (401k)
+Acme matches employee 401k contributions up to 5% of base salary. Vesting schedule:
+- Year 1: 0% vested
+- Year 2: 25% vested
+- Year 3: 50% vested
+- Year 4: 75% vested
+- Year 5+: 100% vested
+
+2.5 Paid Time Off (PTO)
+Level 1–2 employees: 15 days PTO + 10 federal holidays
+Level 3–4 employees: 20 days PTO + 10 federal holidays
+Level 5–6 employees: Unlimited PTO (subject to manager approval)
+Sick leave: 10 days per year, non-transferable
+Parental leave: 12 weeks fully paid for primary caregiver, 4 weeks for secondary
+
+========================================================
+SECTION 3: CODE OF CONDUCT
+========================================================
+
+3.1 Workplace Behavior
+All employees are expected to maintain professional conduct at all times. Harassment, discrimination, or any form of workplace violence will result in immediate termination. Employees are required to complete mandatory annual ethics training.
+
+3.2 Conflict of Interest
+Employees must disclose any personal interests that could conflict with company interests. Outside employment in competing firms must be disclosed to HR. Board membership or consulting engagements require VP approval.
+
+3.3 Confidentiality Agreement
+All employees sign an NDA upon joining. Proprietary information, trade secrets, client data, and internal financials must not be disclosed externally. Violation results in immediate termination and potential legal action.
+
+3.4 Social Media Policy
+Employees may not post confidential company information on social media. Official company communications must go through Marketing. Employees may identify as Acme employees but must clarify they speak for themselves, not the company.
+
+========================================================
+SECTION 4: PERFORMANCE MANAGEMENT
+========================================================
+
+4.1 Review Cycle
+Performance reviews occur twice yearly: Mid-Year (June) and Annual (December).
+Managers submit reviews using the standard Performance Review Form (HR-PRF-001).
+Employees complete self-assessments one week prior to manager review.
+
+4.2 Performance Improvement Plans (PIP)
+Employees rated "Needs Improvement" for two consecutive reviews will be placed on a 60-day PIP.
+PIP must include: specific measurable goals, weekly check-ins, and documented progress.
+Failure to meet PIP objectives may result in termination.
+
+4.3 Promotion Criteria
+Promotions are based on: sustained high performance (2+ review cycles), demonstrated competency at the next level, business need, and manager endorsement. Promotion requests submitted by managers to HR by November 1 for January effective date.
+
+========================================================
+SECTION 5: TERMINATION PROCEDURES
+========================================================
+
+5.1 Voluntary Resignation
+Employee must provide minimum 2 weeks written notice (4 weeks for Level 4+).
+Exit interview conducted by HR within final week.
+Final paycheck issued on last day of employment per state law.
+
+5.2 Involuntary Termination
+Termination with cause: Immediate, no severance.
+Termination without cause: 2 weeks severance per year of service (max 26 weeks).
+All company property must be returned on termination date. System access revoked within 1 hour.
+
+5.3 Reduction in Force (RIF)
+In cases of company-wide layoffs, selection criteria are: performance rating, role criticality, seniority. Affected employees receive enhanced severance: 3 weeks per year of service + 3 months COBRA coverage.
+
+========================================================
+DOCUMENT END — HR POLICY HANDBOOK v4.2
+For questions contact: hr-policies@acmecorp.com
+========================================================

@@ -1,0 +1,105 @@
+{
+  "version": "1.0",
+  "last_updated": "2024-01-01",
+  "description": "Enterprise RAG System - Role-Based Access Control Policies",
+
+  "roles": {
+    "admin": {
+      "description": "Full system access - IT leadership and designated system admins",
+      "allowed_collections": ["hr_docs", "finance_data", "it_logs", "public"],
+      "allowed_doc_types": ["pdf", "csv", "json", "txt"],
+      "can_see_salary": true,
+      "can_see_security_incidents": true,
+      "can_see_credentials": true,
+      "can_see_pii": true,
+      "max_results_per_query": 10
+    },
+    "hr_manager": {
+      "description": "HR staff and people managers",
+      "allowed_collections": ["hr_docs", "public"],
+      "allowed_doc_types": ["pdf", "csv", "txt"],
+      "can_see_salary": true,
+      "can_see_security_incidents": false,
+      "can_see_credentials": false,
+      "can_see_pii": true,
+      "max_results_per_query": 8
+    },
+    "finance_analyst": {
+      "description": "Finance, accounting, and FP&A staff",
+      "allowed_collections": ["finance_data", "public"],
+      "allowed_doc_types": ["csv", "pdf", "txt"],
+      "can_see_salary": false,
+      "can_see_security_incidents": false,
+      "can_see_credentials": false,
+      "can_see_pii": false,
+      "max_results_per_query": 8
+    },
+    "it_support": {
+      "description": "IT department and technical operations staff",
+      "allowed_collections": ["it_logs", "public"],
+      "allowed_doc_types": ["json", "txt"],
+      "can_see_salary": false,
+      "can_see_security_incidents": true,
+      "can_see_credentials": false,
+      "can_see_pii": false,
+      "max_results_per_query": 8
+    },
+    "employee": {
+      "description": "General employee - access to public information only",
+      "allowed_collections": ["public"],
+      "allowed_doc_types": ["txt"],
+      "can_see_salary": false,
+      "can_see_security_incidents": false,
+      "can_see_credentials": false,
+      "can_see_pii": false,
+      "max_results_per_query": 5
+    }
+  },
+
+  "collections": {
+    "hr_docs": {
+      "description": "HR policies, employee records, compliance docs",
+      "source_files": ["hr_policy_handbook.txt", "compliance_policy.txt", "employees.csv"],
+      "sensitivity": "CONFIDENTIAL",
+      "minimum_role": "hr_manager"
+    },
+    "finance_data": {
+      "description": "Financial reports, budgets, department spend",
+      "source_files": ["department_financials.csv"],
+      "sensitivity": "RESTRICTED",
+      "minimum_role": "finance_analyst"
+    },
+    "it_logs": {
+      "description": "Audit logs, system alerts, security incidents",
+      "source_files": ["audit_logs.json", "system_alerts.json", "it_infrastructure_report_q1_2024.txt"],
+      "sensitivity": "RESTRICTED",
+      "minimum_role": "it_support"
+    },
+    "public": {
+      "description": "General company information accessible to all employees",
+      "source_files": ["company_faq.txt"],
+      "sensitivity": "PUBLIC",
+      "minimum_role": "employee"
+    }
+  },
+
+  "users": {
+    "alice_admin": {"role": "admin", "name": "Alice Admin", "department": "IT"},
+    "tom_hr": {"role": "hr_manager", "name": "Tom HR", "department": "Human Resources"},
+    "fiona_finance": {"role": "finance_analyst", "name": "Fiona Finance", "department": "Finance"},
+    "ivan_it": {"role": "it_support", "name": "Ivan IT", "department": "IT Support"},
+    "eve_employee": {"role": "employee", "name": "Eve Employee", "department": "Marketing"}
+  },
+
+  "sensitive_keywords": {
+    "salary_related": ["salary", "compensation", "pay", "wage", "bonus", "benefits cost", "salary band"],
+    "security_sensitive": ["credential", "password", "api key", "secret", "token", "ssh key"],
+    "pii_related": ["social security", "ssn", "date of birth", "passport", "bank account"]
+  },
+
+  "access_denied_messages": {
+    "wrong_role": "Access denied: Your role ({role}) does not have permission to access {collection} data.",
+    "sensitive_field": "This information is restricted. Please contact your HR manager or IT administrator.",
+    "not_found": "No relevant information found in your accessible data sources."
+  }
+}

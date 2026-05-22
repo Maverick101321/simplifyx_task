@@ -1,0 +1,51 @@
+employee_id,full_name,email,department,role,level,salary,manager_id,hire_date,status,location,performance_rating
+EMP001,Alice Johnson,ajohnson@acmecorp.com,Engineering,Senior Software Engineer,3,112000,EMP045,2019-03-15,Active,Austin TX,Exceeds Expectations
+EMP002,Bob Martinez,bmartinez@acmecorp.com,Finance,Financial Analyst,2,78000,EMP032,2021-06-01,Active,Chicago IL,Meets Expectations
+EMP003,Carol White,cwhite@acmecorp.com,HR,HR Business Partner,3,95000,EMP010,2018-11-20,Active,Austin TX,Exceeds Expectations
+EMP004,David Kim,dkim@acmecorp.com,IT,Systems Administrator,2,72000,EMP015,2022-01-10,Active,Austin TX,Meets Expectations
+EMP005,Emma Davis,edavis@acmecorp.com,Sales,Account Executive,2,68000,EMP029,2020-08-15,Active,New York NY,Exceeds Expectations
+EMP006,Frank Lopez,flopez@acmecorp.com,Engineering,Principal Engineer,4,155000,EMP045,2016-05-03,Active,Austin TX,Exceeds Expectations
+EMP007,Grace Chen,gchen@acmecorp.com,Finance,Senior Financial Analyst,3,101000,EMP032,2017-09-22,Active,Chicago IL,Meets Expectations
+EMP008,Henry Wilson,hwilson@acmecorp.com,Legal,Corporate Counsel,3,135000,EMP011,2019-07-30,Active,Austin TX,Meets Expectations
+EMP009,Isabella Moore,imoore@acmecorp.com,Marketing,Marketing Manager,3,98000,EMP031,2020-02-14,Active,New York NY,Exceeds Expectations
+EMP010,James Park,jpark@acmecorp.com,IT,VP of IT,5,195000,EMP001,2015-01-12,Active,Austin TX,Exceeds Expectations
+EMP011,Karen Brown,kbrown@acmecorp.com,Legal,General Counsel,5,210000,EMP050,2014-08-01,Active,Austin TX,Exceeds Expectations
+EMP012,Liam Taylor,ltaylor@acmecorp.com,Engineering,Junior Developer,1,56000,EMP045,2023-06-15,Active,Austin TX,Meets Expectations
+EMP013,Maya Patel,mpatel@acmecorp.com,HR,HR Coordinator,1,48000,EMP010,2023-09-01,Active,Austin TX,Needs Improvement
+EMP014,Nathan Scott,nscott@acmecorp.com,Finance,Finance Director,5,182000,EMP032,2016-03-08,Active,Chicago IL,Meets Expectations
+EMP015,Olivia Adams,oadams@acmecorp.com,IT,IT Manager,4,138000,EMP010,2018-04-17,Active,Austin TX,Meets Expectations
+EMP016,Paul Turner,pturner@acmecorp.com,Sales,Sales Director,5,178000,EMP050,2015-11-30,Active,New York NY,Exceeds Expectations
+EMP017,Quinn Foster,qfoster@acmecorp.com,Engineering,Software Engineer,2,82000,EMP045,2021-03-22,Active,Austin TX,Meets Expectations
+EMP018,Rachel Green,rgreen@acmecorp.com,Marketing,Content Strategist,2,71000,EMP031,2022-07-11,Active,New York NY,Meets Expectations
+EMP019,Samuel Harris,sharris@acmecorp.com,Finance,Accountant,2,74000,EMP032,2020-11-05,Active,Chicago IL,Meets Expectations
+EMP020,Tina Robinson,trobinson@acmecorp.com,HR,HR Manager,4,125000,EMP010,2017-02-28,Active,Austin TX,Exceeds Expectations
+EMP021,Uma Sharma,usharma@acmecorp.com,Engineering,DevOps Engineer,3,108000,EMP045,2019-10-14,Active,Austin TX,Exceeds Expectations
+EMP022,Victor Nguyen,vnguyen@acmecorp.com,IT,Network Engineer,3,96000,EMP015,2018-08-20,Active,Austin TX,Meets Expectations
+EMP023,Wendy Collins,wcollins@acmecorp.com,Sales,Sales Rep,1,52000,EMP029,2023-04-03,Active,Chicago IL,Meets Expectations
+EMP024,Xander Bell,xbell@acmecorp.com,Engineering,Staff Engineer,4,148000,EMP045,2017-06-19,Active,Austin TX,Exceeds Expectations
+EMP025,Yara Ahmed,yahmed@acmecorp.com,Compliance,Compliance Analyst,2,79000,EMP033,2021-09-27,Active,Austin TX,Meets Expectations
+EMP026,Zoe Martin,zmartin@acmecorp.com,Finance,FP&A Analyst,2,81000,EMP032,2020-05-18,Active,Chicago IL,Exceeds Expectations
+EMP027,Aaron Lewis,alewis@acmecorp.com,Engineering,Senior Engineer,3,115000,EMP045,2018-12-10,Active,Austin TX,Meets Expectations
+EMP028,Brenda Clark,bclark@acmecorp.com,HR,Recruiter,2,67000,EMP020,2022-03-14,Active,Austin TX,Meets Expectations
+EMP029,Carlos Rivera,crivera@acmecorp.com,Sales,VP of Sales,5,205000,EMP050,2014-10-01,Active,New York NY,Exceeds Expectations
+EMP030,Diana Torres,dtorres@acmecorp.com,IT,Security Engineer,3,118000,EMP010,2019-05-06,Active,Austin TX,Exceeds Expectations
+EMP031,Edward Hall,ehall@acmecorp.com,Marketing,VP of Marketing,5,189000,EMP050,2015-07-22,Active,New York NY,Meets Expectations
+EMP032,Fiona Wallace,fwallace@acmecorp.com,Finance,CFO,6,325000,EMP050,2013-04-15,Active,Chicago IL,Exceeds Expectations
+EMP033,George Thompson,gthompson@acmecorp.com,Compliance,CCO,5,198000,EMP050,2014-02-28,Active,Austin TX,Meets Expectations
+EMP034,Hannah Baker,hbaker@acmecorp.com,Engineering,QA Engineer,2,76000,EMP045,2021-11-08,Active,Austin TX,Meets Expectations
+EMP035,Ian Walker,iwalker@acmecorp.com,IT,Cloud Architect,4,152000,EMP015,2017-08-31,Active,Austin TX,Exceeds Expectations
+EMP036,Julia Reed,jreed@acmecorp.com,Sales,Account Manager,2,73000,EMP029,2022-02-07,Active,Chicago IL,Meets Expectations
+EMP037,Kevin Morgan,kmorgan@acmecorp.com,Finance,Tax Analyst,2,77000,EMP032,2021-07-19,Active,Chicago IL,Needs Improvement
+EMP038,Laura Cox,lcox@acmecorp.com,Marketing,Brand Manager,3,92000,EMP031,2019-01-28,Active,New York NY,Meets Expectations
+EMP039,Michael Price,mprice@acmecorp.com,Legal,Associate Counsel,2,118000,EMP011,2022-09-12,Active,Austin TX,Meets Expectations
+EMP040,Natalie James,njames@acmecorp.com,Engineering,Product Manager,4,142000,EMP050,2018-06-04,Active,Austin TX,Exceeds Expectations
+EMP041,Oscar King,oking@acmecorp.com,IT,Help Desk Technician,1,45000,EMP015,2023-08-21,Active,Austin TX,Meets Expectations
+EMP042,Patricia Evans,pevans@acmecorp.com,HR,Learning & Development,3,89000,EMP020,2020-04-13,Active,Austin TX,Meets Expectations
+EMP043,Quentin Ross,qross@acmecorp.com,Finance,Controller,4,145000,EMP032,2016-10-17,Active,Chicago IL,Exceeds Expectations
+EMP044,Rebecca Cruz,rcruz@acmecorp.com,Sales,Regional Manager,4,140000,EMP029,2017-03-25,Active,New York NY,Meets Expectations
+EMP045,Steven Ward,sward@acmecorp.com,Engineering,VP of Engineering,5,212000,EMP050,2013-09-16,Active,Austin TX,Exceeds Expectations
+EMP046,Teresa Diaz,tdiaz@acmecorp.com,Compliance,Privacy Analyst,2,82000,EMP033,2021-05-24,Active,Austin TX,Meets Expectations
+EMP047,Ulrich Bauer,ubauer@acmecorp.com,IT,Database Admin,3,104000,EMP015,2019-12-09,Active,Austin TX,Meets Expectations
+EMP048,Vanessa Long,vlong@acmecorp.com,Marketing,Digital Marketing Specialist,2,70000,EMP031,2022-06-30,Active,New York NY,Meets Expectations
+EMP049,Walter Scott,wscott@acmecorp.com,Finance,Senior Accountant,3,93000,EMP032,2018-03-11,Active,Chicago IL,Meets Expectations
+EMP050,Ximena Ortiz,xortiz@acmecorp.com,Executive,CEO,6,485000,,2012-01-15,Active,Austin TX,Exceeds Expectations

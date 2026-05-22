@@ -1,0 +1,69 @@
+ACME CORPORATION — EMPLOYEE FAQ
+Classification: PUBLIC — All Employees
+Last Updated: January 2024
+
+========================================================
+FREQUENTLY ASKED QUESTIONS
+========================================================
+
+Q: What are Acme's office hours?
+A: Standard office hours are 9 AM – 6 PM local time, Monday through Friday. Flexible work arrangements are available with manager approval. Remote work is allowed up to 3 days per week for eligible roles.
+
+Q: How do I submit a time-off request?
+A: Submit PTO requests through Workday at least 5 business days in advance. For medical leave exceeding 3 days, contact HR (hr@acmecorp.com) for FMLA paperwork. Emergency time-off should be communicated to your manager directly.
+
+Q: What is the process for expense reimbursement?
+A: Submit expense reports through Concur within 30 days of the expense. Receipts required for expenses over $25. Manager approval required. Reimbursement processed within 2 payroll cycles. Travel bookings above $500 require pre-approval.
+
+Q: How do I access company systems remotely?
+A: Use Cisco AnyConnect VPN available at vpn.acmecorp.com. Your corporate credentials (email/password) plus MFA are required. For issues, contact IT Help Desk at helpdesk@acmecorp.com or extension 4357.
+
+Q: What benefits does Acme offer?
+A: Acme offers health insurance (medical, dental, vision), 401k with company match up to 5%, paid time off, parental leave, life insurance, employee assistance program (EAP), professional development budget ($1,500/year for L1-L3, $2,500/year for L4+), and discounted gym membership.
+
+Q: How do I enroll in benefits?
+A: New hire benefits enrollment window: 30 days from start date. Annual open enrollment: October 1–31. Changes outside these windows require a qualifying life event (marriage, birth, etc.). Contact HR at benefits@acmecorp.com for assistance.
+
+Q: What is the IT help desk number?
+A: IT Help Desk: helpdesk@acmecorp.com | Phone: ext. 4357 | Hours: 7 AM – 9 PM CT weekdays. For after-hours critical issues, call the on-call line: 1-800-555-ACME (2263).
+
+Q: Where are Acme's offices located?
+A: Headquarters: 200 Main Street, Austin, TX 78701. Regional offices in Chicago IL, New York NY, San Francisco CA, Boston MA, and London UK. Contact facilities@acmecorp.com for office access.
+
+Q: What is Acme's work from home policy?
+A: Hybrid work is standard: 2 days in office per week minimum for most roles. Engineering and IT roles may work remotely up to 4 days/week. Fully remote roles are designated at hire. Home office equipment: $500 stipend for new hires.
+
+Q: How do I report a technical issue?
+A: For non-urgent issues: helpdesk@acmecorp.com or submit a ticket at tickets.acmecorp.com. For urgent issues affecting work: call ext. 4357. For security concerns: security@acmecorp.com (monitored 24/7).
+
+Q: What is the company's parental leave policy?
+A: Primary caregiver: 12 weeks fully paid leave. Secondary caregiver: 4 weeks fully paid leave. Adoptive parents: same as birth parents. Leave can be taken any time within 12 months of birth/adoption. Contact HR for paperwork.
+
+Q: How do I set up my new employee equipment?
+A: IT will provision your laptop before your start date. Follow the setup guide at onboarding.acmecorp.com. For issues, contact the Help Desk. Standard equipment: MacBook Pro or Dell Latitude based on role, monitors, accessories.
+
+Q: What is the dress code?
+A: Business casual in the office. Client-facing meetings: business professional. Remote/video calls: presentable from the waist up. Casual Fridays are encouraged. Refer to the HR policy handbook for full details.
+
+Q: How do I update my personal information (address, emergency contact)?
+A: Update personal information in Workday under "Personal Information." For legal name changes, contact HR with supporting documentation. Emergency contact updates: Workday > Profile > Emergency Contacts.
+
+Q: What training is mandatory?
+A: Annual required training: Security Awareness, Anti-Harassment, Ethics & Code of Conduct, Privacy Fundamentals. New hire training: completed within first 30 days. Training tracked in Workday Learning. Non-completion after deadline triggers manager escalation.
+
+Q: How does performance review work?
+A: Two reviews per year: Mid-Year (June) and Annual (December). You complete a self-assessment first, then meet with your manager. Ratings: Exceeds Expectations, Meets Expectations, Needs Improvement. Ratings influence bonuses and promotion decisions.
+
+Q: How do I access the employee portal?
+A: Go to portal.acmecorp.com using your corporate credentials. The portal has links to Workday, Concur, IT tickets, company news, org chart, and HR resources. First-time setup requires MFA enrollment via Okta Verify.
+
+Q: Who do I contact for payroll questions?
+A: Contact payroll@acmecorp.com for any payroll inquiries. Payroll processes biweekly (every other Friday). Year-end W-2s available in Workday by January 31.
+
+Q: What is the laptop refresh policy?
+A: Laptops are replaced every 3 years. To request early replacement due to hardware failure, open an IT ticket. Refresh cycle notifications sent by IT 60 days in advance.
+
+========================================================
+DOCUMENT END — EMPLOYEE FAQ
+For additional questions: hr@acmecorp.com | it@acmecorp.com
+========================================================
